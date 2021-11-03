@@ -18,18 +18,18 @@ Avec la pression constante du travail qui demande rapidité et rigueur, un défi
     - Affichage de boissons
     - Système de sélection
     - Visualisation du prix de la commande
-    - Classifier les boissons
 - Envoie de la commande au bar.
     - Validation de la commande.
-    - Modification de la commande.
 - Affichage des boissons commandées
     - Dashboard des boissons avec infos supplémentaires.
 - Validation au bar des boissons préparées.
     - Validation des boissons distribuées.
-    - Affichage de l'addition.
-- Sytème de notification polling
 
 ## Objectifs secondaires
 
 - Système de web socket (push) sur l'interface des commandes.
 - Système de notifications push.
+- Modification de la commande.
+- Système de classification des boissons (bières, soft, etc...)
+- Addition des clients
+- Système de notifications polling
