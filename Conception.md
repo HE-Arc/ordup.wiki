@@ -4,7 +4,7 @@
 
 # Modèle Logique de données
 
-![](https://i.imgur.com/aeI1WP3.png)
+![](https://i.imgur.com/su1hlsd.png)
 
 # Table des contraintes (à voir)
 
