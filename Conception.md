@@ -34,7 +34,7 @@
 | waiter_id | INT | - | non | - |
 | place_id | INT | - | non | - |
 | amount | FLOAT | - | oui | 0 |
-| isPayed | BOOLEAN | 1 | non | false |
+| isPaid | BOOLEAN | 1 | non | false |
 | hour | DATETIME | - | non | date.now() |
 
 | clé | champ(s) | cible |
@@ -44,7 +44,7 @@
 | Foreign key | waiter_id | Employee.id |
 | Foreign key | place_id | Place.id |
 
-## Type
+## Category
 
 | champ | type | longueur | null | défaut |
 |---|---|---|---|---|
@@ -70,13 +70,14 @@
 | Primary key | id | - |
 | Foreign key | type_id | Type.id |
 
-## Sheet
+## Drink_in_Command
 
 | champ | type | longueur | null | défaut |
 |---|---|---|---|---|
 | id | INT | - | non  | - |
 | drink_id | INT | - | non | - |
 | command_id | INT | - | non | - |
+| quantity | INT| - | non | - |
 
 | clé | champ(s) | cible |
 |---|---|---|
@@ -84,7 +85,7 @@
 | Foreign key | drink_id | Drink.id |
 | Foreign key | command_id | Command.id |
 
-## Place
+## Bar_Table
 
 | champ | type | longueur | null | défaut |
 |---|---|---|---|---|
